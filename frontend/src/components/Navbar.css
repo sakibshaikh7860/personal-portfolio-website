@@ -1,0 +1,112 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 76px;
+  padding: 14px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: rgba(10, 7, 17, 0.97);
+  border-bottom: 1px solid rgba(167, 139, 250, 0.15);
+  backdrop-filter: blur(12px);
+}
+
+.navbar-logo {
+  color: #a78bfa;
+  font-size: 32px;
+  font-weight: 850;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.navbar-logo span {
+  color: #d8b4fe;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 42px);
+}
+
+.nav-link {
+  color: #ded9e8;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #c084fc;
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    min-height: 68px;
+    padding: 12px 5%;
+    flex-wrap: wrap;
+  }
+
+  .navbar-logo {
+    font-size: 26px;
+  }
+
+  .navbar-links {
+    width: 100%;
+    gap: 18px;
+    overflow-x: auto;
+    padding: 4px 0 8px;
+  }
+
+  .nav-link {
+    flex: 0 0 auto;
+    font-size: 13px;
+  }
+}
+
+
+/* Hamburger button */
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #c084fc;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+
+  .navbar {
+    position: sticky;
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-top: 15px;
+  }
+
+  .navbar-links.active {
+    display: flex;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(167, 139, 250, 0.15);
+  }
+}
