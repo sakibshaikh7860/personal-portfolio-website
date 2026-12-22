@@ -19,7 +19,7 @@ const projectsData = [
       "Dedicated About, Education and Skills sections",
       "Project showcase and contact form interface",
     ],
-    github: "https://github.com/",
+    github: "https://github.com/sakibshaikh7860/personal-portfolio-website",
     demo: "#home",
   },
   {
