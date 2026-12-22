@@ -20,7 +20,7 @@ const projectsData = [
       "Project showcase and contact form interface",
     ],
     github: "https://github.com/sakibshaikh7860/personal-portfolio-website",
-    demo: "#home",
+    demo: "https://personal-portfolio-website-eosin-six.vercel.app/",
   },
   {
     id: "02",
